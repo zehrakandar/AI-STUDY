@@ -132,7 +132,7 @@ export default function AssistantScreen() {
 
     try {
       const response = await fetch(
-        "http://192.168.1.105:3000/assistant",
+       "https://ai-study-lxid.onrender.com /assistant",
         {
           method: "POST",
           headers: {

@@ -1,13 +1,13 @@
 import React, { useState } from "react";
 import {
-    ActivityIndicator,
-    Alert,
-    ScrollView,
-    StyleSheet,
-    Text,
-    TextInput,
-    TouchableOpacity,
-    View,
+  ActivityIndicator,
+  Alert,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
 } from "react-native";
 
 type QuizQuestion = {
@@ -44,7 +44,7 @@ export default function QuizScreen() {
 
     try {
       const response = await fetch(
-        "http://192.168.1.105:3000/quiz",
+        "https://ai-study-lxid.onrender.com/quiz",
         {
           method: "POST",
           headers: {

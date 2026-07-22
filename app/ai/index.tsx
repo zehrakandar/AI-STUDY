@@ -163,7 +163,7 @@ export default function AIScreen() {
 
     try {
       const response = await fetch(
-        "http://192.168.1.105:3000/ask",
+        https://ai-study-lxid.onrender.com"/ask",
         {
           method: "POST",
           headers: {
